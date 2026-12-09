@@ -2,7 +2,7 @@
 #SBATCH --account=rrg-guanuofa
 #SBATCH --gpus-per-node=h100:1
 #SBATCH --mem=32G
-#SBATCH --time=6:00:0
+#SBATCH --time=0:6:0
 #SBATCH --job-name=prediction-both-step-2-train-test-large
 #SBATCH --output=output/prediction_both_step_2_train_test_large_%j.out
 #SBATCH --err=output/prediction_both_step_2_train_test_large_%j.err

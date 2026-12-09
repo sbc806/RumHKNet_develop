@@ -3,9 +3,9 @@
 #SBATCH --gpus-per-node=h100:1
 #SBATCH --mem=32G
 #SBATCH --time=1-0
-#SBATCH --job-name=prediction-both-step-4-train-0-v4
-#SBATCH --output=output/prediction_both_step_4_train_0_v4_%j.out
-#SBATCH --err=output/prediction_both_step_4_train_0_v4_%j.err
+#SBATCH --job-name=prediction-both-step-4-train-2-v4
+#SBATCH --output=output/prediction_both_step_4_train_2_v4_%j.out
+#SBATCH --err=output/prediction_both_step_4_train_2_v4_%j.err
 
 
 module load python/3.11

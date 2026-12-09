@@ -4,8 +4,8 @@
 #SBATCH --mem=32G
 #SBATCH --time=1-0
 #SBATCH --job-name=prediction-both-step-4-train-0-v4
-#SBATCH --output=output/prediction_both_step_4_large_v4_%j.out
-#SBATCH --err=output/prediction_both_step_4_large_v4_%j.err
+#SBATCH --output=output/prediction_both_step_4_train_0_v4_%j.out
+#SBATCH --err=output/prediction_both_step_4_train_0_v4_%j.err
 
 
 module load python/3.11
@@ -16,9 +16,9 @@ cd /home/schen123/projects/rrg-guanuofa/schen123/kinases/virtual_environments
 source TEST/bin/activate
 
 
-cd /home/schen123/scratch/kinases/sbc806/RumHKNet_develop/src/
+cd /home/schen123/scratch/kinases/sbc806_1/RumHKNet_develop/src/
 # cat transformer_step_2_4_1.sh > /home/schen123/projects/rrg-guanuofa/schen123/kinases/sbc806/RumHKNet/bash_scripts_nibi/step_2/transformer/output/transformer_step_2_4_1_$SLURM_JOB_ID.txt
-./prediction_scripts/step_4/both/prediction_both_step_4.sh 0.2 02 newadd_155098MAGs_large_step_3_histidine_kinase_family 34551
+./prediction_scripts/step_4/both/prediction_both_step_4.sh 0.2 02 2026_12_09_train_0 34551
 
 
 deactivate

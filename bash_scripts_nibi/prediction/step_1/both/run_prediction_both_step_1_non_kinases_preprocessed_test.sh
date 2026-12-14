@@ -1,8 +1,8 @@
 #!/bin/bash
-#SBATCH --account=def-guanuofa
+#SBATCH --account=rrg-guanuofa
 #SBATCH --gpus-per-node=h100:1
 #SBATCH --mem=32G
-#SBATCH --time=6:0:0
+#SBATCH --time=1
 #SBATCH --job-name=prediction-both-step-1-non_kinases_preprocessed-test
 #SBATCH --output=output/prediction_both_step_1_non_kinases_preprocessed_test_%j.out
 #SBATCH --err=output/prediction_both_step_1_non_kinases_preprocessed_test_%j.err
